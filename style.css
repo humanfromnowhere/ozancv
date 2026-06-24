@@ -1,0 +1,27 @@
+/* Arka plan resminin kenarlarını yumuşatmak için maske */
+.radial-mask {
+  mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 80%);
+  -webkit-mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 80%);
+}
+
+/* Sonsuz kayan yazı animasyonu */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 35s linear infinite;
+}
+
+/* Resim keskinleştirme */
+.img-rendering-crisp {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+/* Akıcı animasyonlar için CSS Geçiş Tanımı */
+.will-animate {
+  transition-property: opacity, transform;
+  transition-timing-function: cubic-bezier(0.25, 1, 0.5, 1); /* @react-spring hissiyatı için bounceless spring eğrisi */
+}

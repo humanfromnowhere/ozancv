@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ozan Özen // Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['ui-sans-serif', 'system-ui'],
+                        mono: ['ui-monospace', 'SFMono-Regular'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen w-full bg-[#050505] text-white font-sans flex flex-col justify-between selection:bg-white selection:text-black antialiased relative overflow-x-hidden">
+
+    <div class="fixed inset-0 pointer-events-none z-0 flex items-center justify-center overflow-hidden opacity-20 mix-blend-screen select-none radial-mask">
+        <img src="/pacto-visual-cWOzOnSoh6Q-unsplash.jpg" alt="Ambient Background" class="w-full h-full object-cover object-center img-rendering-crisp">
+    </div>
+
+    <header class="w-full border-b border-white/10 px-8 md:px-16 py-5 flex justify-between items-center font-mono text-xs font-semibold tracking-wider text-neutral-400 uppercase relative z-10">
+        <div>STATUS // LIVE ARCHIVE</div>
+        <nav class="flex items-center gap-6">
+            <a href="/about" class="hover:text-white transition-colors duration-500">About</a>
+            <span class="text-neutral-800">//</span>
+            <a href="/cv" class="hover:text-white transition-colors duration-500">Vitae</a>
+            <span class="text-neutral-800">//</span>
+            <a href="/certifications" class="hover:text-white transition-colors duration-500">Certs</a>
+            <span class="text-neutral-800">//</span>
+            <span>ANKARA, TR // 2026</span>
+        </nav>
+    </header>
+
+    <main class="w-full max-w-screen-2xl mx-auto px-8 md:px-16 pt-32 pb-24 flex flex-col items-center text-center flex-grow justify-center relative z-10">
+        <div class="space-y-8">
+            <div id="hero-title" class="will-animate opacity-0 translate-y-[50px] transition-all">
+                <h1 class="text-6xl sm:text-8xl md:text-9xl lg:text-[11rem] font-black tracking-[-0.06em] text-white leading-[0.9] block overflow-visible">
+                    Ozan Özen
+                </h1>
+            </div>
+            <div id="hero-divider" class="will-animate opacity-0 translate-y-[30px] transition-all">
+                <div class="h-px w-20 bg-white/30 mx-auto"></div>
+            </div>
+            <div id="hero-sub" class="will-animate opacity-0 translate-y-[30px] transition-all">
+                <p class="max-w-3xl text-base md:text-lg lg:text-xl text-neutral-400 leading-relaxed tracking-[0.02em] mx-auto">
+                    Shaping the frontier of language and logic. English Language Educator, AI Model Trainer, and Tech Journalist bridging the gap between human expression and machine intelligence.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <section class="w-full border-t border-white/10 bg-black/40 backdrop-blur-md relative z-10">
+        <div id="pillars-container" class="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-3 border-x border-white/10 divide-y md:divide-y-0 md:divide-x divide-white/10">
+            </div>
+    </section>
+
+    <footer class="w-full py-5 bg-black border-t border-white/10 overflow-hidden group relative z-10">
+        <div id="marquee-container" class="flex whitespace-nowrap animate-marquee group-hover:[animation-play-state:paused] cursor-default">
+            </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
